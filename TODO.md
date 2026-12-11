@@ -68,6 +68,12 @@ Which moons have the standard four-paragraph header (Common Locations / Origins 
 
 ---
 
+## Mechanical Gaps
+
+- [ ] **Involuntary shifting + Frenzy interaction** — If a Frenzy save fails and the werewolf shifts toward Animal Form, does this count as involuntary shifting for the purposes of the Involuntary Shifting rules? Clarify.
+
+---
+
 ## Others
 - [ ] Add a box explaining why the tribes are not balanced.
 - [ ] I really need to do somethin about Sarlona, the Dreaming Dark and the Cyran werewolves.
