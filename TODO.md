@@ -9,13 +9,13 @@
 | Nymm      | Hospitality  | Daanvi, the Perfect Order        | 11    | Immune to charmed + frightened in Hybrid           |
 | Lharvion  | Detection    | Xoriat, the Realm of Madness     | 12    | Perception adv. vs. hidden (all forms)             |
 | Barrakas  | Finding      | Irian, the Eternal Dawn          | 12    | Keen Hearing & Smell (all forms)                   |
-| Rhaan     | Scribing     | Thelanis, the Faerie Court       | 8     | Fey Ancestry (Hybrid/Dire only)                    |
+| Rhaan     | Scribing     | Thelanis, the Faerie Court       | 10    | Fey Ancestry (Hybrid/Dire only)                    |
 | Sypheros  | Shadow       | Mabar, the Endless Night         | 13    | Frightful Presence on Hybrid shift (Wis save)      |
 | Aryth     | Passage      | Dolurrh, the Realm of the Dead   | 10    | +10ft speed in Hybrid                              |
 | Vult      | Warding      | Shavarath, the Battleground      | 10    | Pack Tactics (all forms)                           |
 | Crya      | Death (lost) | Dal'Quor, the Region of Dreams   | 6     | Immune to sleep + telepathy 60ft (all forms)       |
 
-Nymm gained a two-tier silver-immunity power (*Silver Ward* / *Silver Ward, Greater*), Lharvion gained *Byeshk Fangs* (crits 19–20 vs. Xoriat-native aberrations, plus a cosmetic purple-sheen fur note), Sypheros gained *Holy Weapon, Bestial*, and Crya gained *Deathless Packmate* (raise a dead werewolf as a moon-severed Undead Werewolf minion). A new feat, *Radiant Fangs*, was also added (open to any tribe, themed around Sypheros).
+Nymm gained a two-tier silver-immunity power (*Silver Ward* / *Silver Ward, Greater*), Lharvion gained *Byeshk Fangs* (crits 19–20 vs. Xoriat-native aberrations, plus a cosmetic purple-sheen fur note), Sypheros gained *Holy Weapon, Bestial*, and Crya gained *Deathless Packmate* (raise a dead werewolf as a moon-severed Undead Werewolf minion), and Rhaan gained *Fae Bargain* (trade silver vulnerability for cold-iron vulnerability, no prerequisite) and *Seeming*. A new feat, *Radiant Fangs*, was also added (open to any tribe, themed around Sypheros).
 
 
 ---
@@ -62,7 +62,7 @@ Which moons have the standard four-paragraph header (Common Locations / Origins 
 
 ## Thin Sections Needing Features
 
-- [ ] **Rhaan (8 features)** — the next-thinnest tier, well behind Olarune (19) and Dravago (17). Candidates suggested: *Faerie Fire*, *Seeming*, *Geas*, *Modify Memory*; also considering a high-level transformation spell (*True Polymorph* recommended, *Seeming* as a lighter alternative) — awaiting confirmation.
+- [ ] **Rhaan (10 features)** — now tied with Eyre/Aryth/Vult, but still well behind Olarune (19) and Dravago (17). *Fae Bargain* and *Seeming* are in. Remaining candidates: *Faerie Fire*, *Geas*, *Modify Memory*, a luck/reroll power (Fianna's *Luck of the Irish*), a corruption-exposing power (*Cairbre's Tongue*), and a high-level incorporeal fae-passage capstone (*Fog on the Moor*) — awaiting confirmation.
 
 ---
 
@@ -70,5 +70,4 @@ Which moons have the standard four-paragraph header (Common Locations / Origins 
 - [ ] Add a box explaining why the tribes are not balanced.
 - [ ] I really need to do somethin about Sarlona, the Dreaming Dark and the Cyran werewolves.
 - [ ] Clarify that just touching silver does not detect a werewolf.
-- [ ] Rhaan werewolves need to get some sort of something related to Cold Iron. Maybe a way to substitute their vulnerability?
 - [ ] When did werewolves come into existence? Has to be after elves, at least.
