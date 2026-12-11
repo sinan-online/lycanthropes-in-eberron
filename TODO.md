@@ -6,7 +6,7 @@
 | Therendor | Healing      | Syrania, the Azure Sky           | 9     | Temp HP (level + CON mod) on entering Hybrid       |
 | Eyre      | Making       | Fernia, the Sea of Fire          | 10    | Control Flames + Create Bonfire at will (all forms)|
 | Dravago   | Handling     | Risia, the Plain of Ice          | 17    | —                                                  |
-| Nymm      | Hospitality  | Daanvi, the Perfect Order        | 11    | Immune to charmed + frightened in Hybrid           |
+| Nymm      | Hospitality  | Daanvi, the Perfect Order        | 16    | Immune to charmed + frightened in Hybrid           |
 | Lharvion  | Detection    | Xoriat, the Realm of Madness     | 12    | Perception adv. vs. hidden (all forms)             |
 | Barrakas  | Finding      | Irian, the Eternal Dawn          | 12    | Keen Hearing & Smell (all forms)                   |
 | Rhaan     | Scribing     | Thelanis, the Faerie Court       | 10    | Fey Ancestry (Hybrid/Dire only)                    |
@@ -16,6 +16,8 @@
 | Crya      | Death (lost) | Dal'Quor, the Region of Dreams   | 6     | Immune to sleep + telepathy 60ft (all forms)       |
 
 Nymm gained a two-tier silver-immunity power (*Silver Ward* / *Silver Ward, Greater*), Lharvion gained *Byeshk Fangs* (crits 19–20 vs. Xoriat-native aberrations, plus a cosmetic purple-sheen fur note), Sypheros gained *Holy Weapon, Bestial*, and Crya gained *Deathless Packmate* (raise a dead werewolf as a moon-severed Undead Werewolf minion), and Rhaan gained *Fae Bargain* (trade silver vulnerability for cold-iron vulnerability, no prerequisite) and *Seeming*. A new feat, *Radiant Fangs*, was also added (open to any tribe, themed around Sypheros).
+
+Nymm also gained a genuine command-magic line, distinct from charm: *Dominate Person* (Hybrid only, gaze-lock casting in place of verbal/somatic components, Level 9) with an *Expanded* tier reaching Humanoid/Shifter form; *Dominate Monster* (same gaze-lock mechanic, Level 15) with an *Expanded* tier reaching Dire/Animal form; and *Mass Suggestion* (Level 11), usable only on the werewolf's own ancestral domain (land held by their family for 7+ generations).
 
 
 ---
@@ -49,7 +51,7 @@ Which moons have the standard four-paragraph header (Common Locations / Origins 
 - [x] Sypheros
 - [x] Zarantyr
 - [x] Therendor
-- [ ] Nymm (headers scaffolded with inspiration notes; Common Locations/Origins/Why Does It Matter? content pending)
+- [x] Nymm
 - [ ] Lharvion (headers scaffolded with inspiration notes; Common Locations/Origins/Why Does It Matter? content pending)
 - [ ] Barrakas (headers scaffolded with inspiration notes; Common Locations/Origins content pending)
 - [x] Aryth
