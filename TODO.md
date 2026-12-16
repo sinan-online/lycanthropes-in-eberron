@@ -71,10 +71,12 @@ Which moons have the standard four-paragraph header (Common Locations / Origins 
 ## Mechanical Gaps
 
 - [ ] **Involuntary shifting + Frenzy interaction** — If a Frenzy save fails and the werewolf shifts toward Animal Form, does this count as involuntary shifting for the purposes of the Involuntary Shifting rules? Clarify.
+  *(Lore context clarified 2026-12-13: Involuntary Shifting is now framed as Dyrrn's taint surfacing in all lycanthropes, and Frenzy is the same taint's symptom specifically in a Dyrrn-pact werewolf — see tex/lycanthropes-in-eberron.tex:143-154, 370. The mechanical question itself — whether a failed Frenzy save should borrow Involuntary Shifting's Moonbeam-precedence and free-return clauses — is still open.)*
 
 ---
 
 ## Others
+- [ ] Dyrrn the Corruptor's pact currently grants free pick of "features from all of the moons - whatever they like" (tex/lycanthropes-in-eberron.tex:145) — build a restricted list excluding powers that don't make sense for a daelkyr patron to grant (e.g. anything tied to purely Siberys/divine-light-flavored effects).
 - [ ] Add a box explaining why the tribes are not balanced.
 - [ ] I really need to do somethin about Sarlona, the Dreaming Dark and the Cyran werewolves.
 - [ ] Clarify that just touching silver does not detect a werewolf.
