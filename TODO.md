@@ -3,7 +3,7 @@
 |-----------|--------------|----------------------------------|-------|----------------------------------------------------|
 | Zarantyr  | Storm        | Kythri, the Churning Chaos       | 14    | Advantage on Intimidation (all forms)              |
 | Olarune   | Sentinel     | Lamannia, the Twilight Forest    | 19    | Cannot be surprised (Hybrid/Dire/Animal)           |
-| Therendor | Healing      | Syrania, the Azure Sky           | 9     | Temp HP (level + CON mod) on entering Hybrid       |
+| Therendor | Healing      | Syrania, the Azure Sky           | 12    | Temp HP (level + CON mod) on entering Hybrid       |
 | Eyre      | Making       | Fernia, the Sea of Fire          | 10    | Control Flames + Create Bonfire at will (all forms)|
 | Dravago   | Handling     | Risia, the Plain of Ice          | 17    | —                                                  |
 | Nymm      | Hospitality  | Daanvi, the Perfect Order        | 16    | Immune to charmed + frightened in Hybrid           |
@@ -18,6 +18,8 @@
 Nymm gained a two-tier silver-immunity power (*Silver Ward* / *Silver Ward, Greater*), Lharvion gained *Byeshk Fangs* (crits 19–20 vs. Xoriat-native aberrations, plus a cosmetic purple-sheen fur note), Sypheros gained *Holy Weapon, Bestial*, and Crya gained *Deathless Packmate* (raise a dead werewolf as a moon-severed Undead Werewolf minion), and Rhaan gained *Fae Bargain* (trade silver vulnerability for cold-iron vulnerability, no prerequisite) and *Seeming*. A new feat, *Radiant Fangs*, was also added (open to any tribe, themed around Sypheros).
 
 Nymm also gained a genuine command-magic line, distinct from charm: *Dominate Person* (Hybrid only, gaze-lock casting in place of verbal/somatic components, Level 9) with an *Expanded* tier reaching Humanoid/Shifter form; *Dominate Monster* (same gaze-lock mechanic, Level 15) with an *Expanded* tier reaching Dire/Animal form; and *Mass Suggestion* (Level 11), usable only on the werewolf's own ancestral domain (land held by their family for 7+ generations).
+
+Therendor gained three support/amplification powers fitting Syrania's theme of perfecting rather than just healing: *Howl of Grace* (Bless reskin, earshot-based range instead of a fixed 30 feet, no prerequisite), *Warding Bond* (requires no components, explicitly extends to non-werewolf allies, Level 3), and *Howl of Hope* (Beacon of Hope reskin, same earshot mechanic, Level 5).
 
 
 ---
