@@ -4,6 +4,7 @@
 *.out
 *.pdf
 !pdf/*.pdf
+pdf/*.local.pdf
 *.bbl
 *.bcf
 *.blg
