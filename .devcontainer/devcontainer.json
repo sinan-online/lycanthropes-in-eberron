@@ -1,6 +1,9 @@
 {
 	"name": "LaTeX Dev Container",
-	"dockerFile": "Dockerfile",
+	"build": {
+		"dockerfile": "../scripts/Dockerfile",
+		"context": ".."
+	},
 	"workspaceFolder": "/workspace",
 	"mounts": [
 		"source=${localWorkspaceFolder},target=/workspace,type=bind",
