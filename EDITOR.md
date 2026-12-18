@@ -4,7 +4,7 @@ Editorial worklist. Check items off as you resolve them; line numbers are curren
 
 ## Stale Cross-References
 
-- [ ] tex/lycanthropes-in-eberron.tex:2093 — still calls it "the Moons and Associated Planes table," but the table itself was renamed to "Moons, Tribes and Associated Planes" (tex/lycanthropes-in-eberron.tex:593). Update the in-text reference.
+- [x] tex/lycanthropes-in-eberron.tex:2093 — still calls it "the Moons and Associated Planes table," but the table itself was renamed to "Moons, Tribes and Associated Planes" (tex/lycanthropes-in-eberron.tex:593). Update the in-text reference.
 
 All `\label`/`\hyperref`/`\nameref` pairs were cross-checked — every hyperref/nameref target resolves to an existing label, and there are no remaining `\hyperref{label}{text}` (missing-brackets) bugs elsewhere in the file.
 
@@ -12,11 +12,11 @@ All `\label`/`\hyperref`/`\nameref` pairs were cross-checked — every hyperref/
 
 ## Spelling & Terminology Consistency
 
-- [ ] tex/lycanthropes-in-eberron.tex:2171 — "The Traveller" → "The Traveler" (dominant spelling elsewhere; matches label `par:the-traveler`).
-- [ ] tex/lycanthropes-in-eberron.tex:2173 — "the The Traveller" → "the Traveler" (also fixes a doubled "the the").
-- [ ] tex/lycanthropes-in-eberron.tex:2174 — "The Traveller" → "The Traveler".
-- [ ] tex/lycanthropes-in-eberron.tex:2176 — "The Traveller" (×2 on this line) → "The Traveler".
-- [ ] tex/lycanthropes-in-eberron.tex:454, 465, 487 — these three use "Why Does it Matter?" (lowercase "it"); every tribe section (13 of them) uses "Why Does It Matter?" (capital "It"). Pick one and make it consistent.
+- [x] tex/lycanthropes-in-eberron.tex:2171 — "The Traveller" → "The Traveler" (dominant spelling elsewhere; matches label `par:the-traveler`).
+- [x] tex/lycanthropes-in-eberron.tex:2173 — "the The Traveller" → "the Traveler" (also fixes a doubled "the the").
+- [x] tex/lycanthropes-in-eberron.tex:2174 — "The Traveller" → "The Traveler".
+- [x] tex/lycanthropes-in-eberron.tex:2176 — "The Traveller" (×2 on this line) → "The Traveler".
+- [x] tex/lycanthropes-in-eberron.tex:454, 465, 487 — these three use "Why Does it Matter?" (lowercase "it"); every tribe section (13 of them) uses "Why Does It Matter?" (capital "It"). Pick one and make it consistent. (Standardized on capital "It".)
 
 ---
 
@@ -34,20 +34,20 @@ Matches TODO.md's "Structured Tribe Headers" tracker; these are the exact lines 
 
 ## Copyedit / Typos
 
-- [ ] tex/lycanthropes-in-eberron.tex:81 — "comological" → "cosmological"
-- [ ] tex/lycanthropes-in-eberron.tex:1109 — "aberations" → "aberrations"
-- [ ] tex/lycanthropes-in-eberron.tex:1117 — "intruiging" → "intriguing"
-- [ ] tex/lycanthropes-in-eberron.tex:1236 — "establised" → "established"
-- [ ] tex/lycanthropes-in-eberron.tex:1256 — "crual" → "cruel"
-- [ ] tex/lycanthropes-in-eberron.tex:1994 — "afer" → "after"
-- [ ] tex/lycanthropes-in-eberron.tex:2007 — "perspectves" → "perspectives"; "dispappeared" → "disappeared"
-- [ ] tex/lycanthropes-in-eberron.tex:2010 — "deifinition" → "definition"
-- [ ] tex/lycanthropes-in-eberron.tex:2156, 2157, 2165, 2185, 2197, 2198 — "lycantrop(y/es)" missing the "h" throughout the History section → "lycanthrop(y/es)" (6 occurrences)
-- [ ] tex/lycanthropes-in-eberron.tex:2167 — "possbile" → "possible"; "millenia" → "millennia"
-- [ ] tex/lycanthropes-in-eberron.tex:2199 — "Khorvare" → "Khorvaire"
-- [ ] tex/lycanthropes-in-eberron.tex:2209 — "that ust creates a werewolf" → "that just creates a werewolf"
-- [ ] tex/lycanthropes-in-eberron.tex:2218 — "yeears" → "years"
-- [ ] tex/lycanthropes-in-eberron.tex:2231 — "nother of Khorvaire" — probably "north of Khorvaire"; confirm intent
+- [x] tex/lycanthropes-in-eberron.tex:81 — "comological" → "cosmological"
+- [x] tex/lycanthropes-in-eberron.tex:1109 — "aberations" → "aberrations"
+- [x] tex/lycanthropes-in-eberron.tex:1117 — "intruiging" → "intriguing"
+- [x] tex/lycanthropes-in-eberron.tex:1236 — "establised" → "established"
+- [x] tex/lycanthropes-in-eberron.tex:1256 — "crual" → "cruel"
+- [x] tex/lycanthropes-in-eberron.tex:1994 — "afer" → "after"
+- [x] tex/lycanthropes-in-eberron.tex:2007 — "perspectves" → "perspectives"; "dispappeared" → "disappeared"
+- [x] tex/lycanthropes-in-eberron.tex:2010 — "deifinition" → "definition"
+- [x] tex/lycanthropes-in-eberron.tex:2156, 2157, 2165, 2185, 2197, 2198 — "lycantrop(y/es)" missing the "h" throughout the History section → "lycanthrop(y/es)" (6 occurrences)
+- [x] tex/lycanthropes-in-eberron.tex:2167 — "possbile" → "possible"; "millenia" → "millennia"
+- [x] tex/lycanthropes-in-eberron.tex:2199 — "Khorvare" → "Khorvaire"
+- [x] tex/lycanthropes-in-eberron.tex:2209 — "that ust creates a werewolf" → "that just creates a werewolf"
+- [x] tex/lycanthropes-in-eberron.tex:2218 — "yeears" → "years"
+- [x] tex/lycanthropes-in-eberron.tex:2231 — "nother of Khorvaire" — fixed to "north of Khorvaire" (matches "for polar werebears" later in the same sentence).
 
 (Nearly all of these sit in the still-rough History of Lycanthropy section, which the text itself already flags as a short/unfinished draft — worth a pass once that section is otherwise settled, not urgent before then.)
 
