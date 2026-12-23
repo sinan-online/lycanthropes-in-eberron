@@ -1,0 +1,7 @@
+In a world with a "dozen" moons, which one calls to the werewolf in you?
+
+Werewolves of Eberron reimagines the werewolf as a hereditary bloodline rather than a curse to cure, drawing on both the classic World of Darkness werewolf tradition and Keith Baker's blog post on Eberron lycanthropes, and reworking them into a "dozen" tribes, each bound to one of Eberron's moons and the plane it touches. Use it to run a campaign where the whole party is a pack of werewolf guardians, or mine it for a pack of antagonists with real motives and a real culture behind them, instead of a single full-moon stock monster.
+
+This is a complete player and DM toolkit — a full class progression, five forms from Humanoid to Dire, and dozens of moon-specific powers — built to slot directly into Eberron's intrigue, politics, and manifest zones rather than retread the usual full-moon horror story.
+
+AI Use: I used Claude extensively, writing the book in dialogue format with it. The idea is completely mine, but I used Claude to make suggestions for specific powers, had it write paragraphs. However, I edited everything that it wrote, and never went more than two or three paragraphs of AI-generated writing, and reviewed it all.
