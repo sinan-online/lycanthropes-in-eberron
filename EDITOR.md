@@ -24,11 +24,11 @@ All `\label`/`\hyperref`/`\nameref` pairs were cross-checked — every hyperref/
 
 Matches TODO.md's "Structured Tribe Headers" tracker; these are the exact lines to fill in.
 
-- [ ] tex/lycanthropes-in-eberron.tex:1384 — Lharvion "Common Locations" is still only a `%`-commented options list.
-- [ ] tex/lycanthropes-in-eberron.tex:1386 — Lharvion "Origins" is still only a `%`-commented options list.
-- [ ] tex/lycanthropes-in-eberron.tex:1394 — Lharvion "Why Does It Matter?" is still only a `%`-commented options list.
-- [ ] tex/lycanthropes-in-eberron.tex:1489 — Barrakas "Common Locations" is still only a `%`-commented options list.
-- [ ] tex/lycanthropes-in-eberron.tex:1491 — Barrakas "Origins" is still only a `%`-commented options list.
+- [x] tex/lycanthropes-in-eberron.tex:1384 — Lharvion "Common Locations" is still only a `%`-commented options list. (Written: daelkyr-touched ruins, Shadow Marches, Graywall Mountains, Yarkuun Draal, Quickstone.)
+- [x] tex/lycanthropes-in-eberron.tex:1386 — Lharvion "Origins" is still only a `%`-commented options list. (Written: detection gift slowly tipping into seeing what isn't there, drawing them toward daelkyr-touched sites.)
+- [x] tex/lycanthropes-in-eberron.tex:1394 — Lharvion "Why Does It Matter?" is still only a `%`-commented options list. (Written, with NPC hooks: a Daelkyr-studying professor, a Quickstone frontier pack, the Warlocks of King Grayfinger.)
+- [x] tex/lycanthropes-in-eberron.tex:1489 — Barrakas "Common Locations" is still only a `%`-commented options list. (Written: soulwaters, fixed territory, Droaam frontier.)
+- [x] tex/lycanthropes-in-eberron.tex:1491 — Barrakas "Origins" is still only a `%`-commented options list. (Written: lost-cub/soulwater founding myth; Silver Purge myth folded into Perspectives instead.)
 
 ---
 
